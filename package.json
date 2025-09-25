@@ -1,0 +1,16 @@
+{
+  "name": "repro-dependabot-pnpm-unsupported-transitive-updates",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "license": "ISC",
+  "author": "Karl Horky",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@puppeteer/browsers": "^2.10.10"
+  },
+  "packageManager": "pnpm@10.17.1"
+}
